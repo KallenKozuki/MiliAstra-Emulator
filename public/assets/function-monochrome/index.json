@@ -1,0 +1,3878 @@
+[
+  {
+    "id": 100101,
+    "name": "关闭",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      21.33,
+      21.33
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      32,
+      32
+    ],
+    "url": "/assets/function-monochrome/100101.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-1.png",
+      "sha256": "a4b700bd3ec3a024f641d461e22456e6b877366e09698dc301487d0f25396366",
+      "crop": [
+        54,
+        50,
+        32,
+        32
+      ],
+      "contentBounds": [
+        4,
+        3,
+        28,
+        28
+      ],
+      "method": "white-over-flat-background-alpha"
+    }
+  },
+  {
+    "id": 100102,
+    "name": "勾选",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      21.33,
+      21.33
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      32,
+      32
+    ],
+    "url": "/assets/function-monochrome/100102.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-1.png",
+      "sha256": "a4b700bd3ec3a024f641d461e22456e6b877366e09698dc301487d0f25396366",
+      "crop": [
+        171,
+        50,
+        32,
+        32
+      ],
+      "contentBounds": [
+        2,
+        4,
+        29,
+        27
+      ],
+      "method": "white-over-flat-background-alpha"
+    }
+  },
+  {
+    "id": 100103,
+    "name": "向右",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      21.33,
+      21.33
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      32,
+      32
+    ],
+    "url": "/assets/function-monochrome/100103.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-1.png",
+      "sha256": "a4b700bd3ec3a024f641d461e22456e6b877366e09698dc301487d0f25396366",
+      "crop": [
+        287,
+        50,
+        32,
+        32
+      ],
+      "contentBounds": [
+        12,
+        5,
+        24,
+        26
+      ],
+      "method": "white-over-flat-background-alpha"
+    }
+  },
+  {
+    "id": 100104,
+    "name": "向左",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      21.33,
+      21.33
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      32,
+      32
+    ],
+    "url": "/assets/function-monochrome/100104.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-1.png",
+      "sha256": "a4b700bd3ec3a024f641d461e22456e6b877366e09698dc301487d0f25396366",
+      "crop": [
+        404,
+        50,
+        32,
+        32
+      ],
+      "contentBounds": [
+        8,
+        5,
+        20,
+        26
+      ],
+      "method": "white-over-flat-background-alpha"
+    }
+  },
+  {
+    "id": 100105,
+    "name": "下移",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      21.33,
+      21.33
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      32,
+      32
+    ],
+    "url": "/assets/function-monochrome/100105.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-1.png",
+      "sha256": "a4b700bd3ec3a024f641d461e22456e6b877366e09698dc301487d0f25396366",
+      "crop": [
+        520,
+        50,
+        32,
+        32
+      ],
+      "contentBounds": [
+        6,
+        5,
+        27,
+        25
+      ],
+      "method": "white-over-flat-background-alpha"
+    }
+  },
+  {
+    "id": 100106,
+    "name": "上移",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      21.33,
+      21.33
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      32,
+      32
+    ],
+    "url": "/assets/function-monochrome/100106.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-1.png",
+      "sha256": "a4b700bd3ec3a024f641d461e22456e6b877366e09698dc301487d0f25396366",
+      "crop": [
+        637,
+        50,
+        32,
+        32
+      ],
+      "contentBounds": [
+        5,
+        6,
+        26,
+        26
+      ],
+      "method": "white-over-flat-background-alpha"
+    }
+  },
+  {
+    "id": 100107,
+    "name": "加号",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      21.33,
+      21.33
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      32,
+      32
+    ],
+    "url": "/assets/function-monochrome/100107.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-1.png",
+      "sha256": "a4b700bd3ec3a024f641d461e22456e6b877366e09698dc301487d0f25396366",
+      "crop": [
+        753,
+        50,
+        32,
+        32
+      ],
+      "contentBounds": [
+        3,
+        2,
+        29,
+        28
+      ],
+      "method": "white-over-flat-background-alpha"
+    }
+  },
+  {
+    "id": 100108,
+    "name": "减号",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      21.33,
+      21.33
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      32,
+      32
+    ],
+    "url": "/assets/function-monochrome/100108.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-1.png",
+      "sha256": "a4b700bd3ec3a024f641d461e22456e6b877366e09698dc301487d0f25396366",
+      "crop": [
+        870,
+        50,
+        32,
+        32
+      ],
+      "contentBounds": [
+        2,
+        13,
+        29,
+        18
+      ],
+      "method": "white-over-flat-background-alpha"
+    }
+  },
+  {
+    "id": 100109,
+    "name": "返回",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      21.33,
+      21.33
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      32,
+      32
+    ],
+    "url": "/assets/function-monochrome/100109.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-1.png",
+      "sha256": "a4b700bd3ec3a024f641d461e22456e6b877366e09698dc301487d0f25396366",
+      "crop": [
+        986,
+        50,
+        32,
+        32
+      ],
+      "contentBounds": [
+        3,
+        2,
+        29,
+        29
+      ],
+      "method": "white-over-flat-background-alpha"
+    }
+  },
+  {
+    "id": 100110,
+    "name": "向上箭头",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      21.33,
+      21.33
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      32,
+      32
+    ],
+    "url": "/assets/function-monochrome/100110.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-1.png",
+      "sha256": "a4b700bd3ec3a024f641d461e22456e6b877366e09698dc301487d0f25396366",
+      "crop": [
+        1103,
+        50,
+        32,
+        32
+      ],
+      "contentBounds": [
+        3,
+        2,
+        28,
+        28
+      ],
+      "method": "white-over-flat-background-alpha"
+    }
+  },
+  {
+    "id": 100111,
+    "name": "向下三角",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      21.33,
+      21.33
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      32,
+      32
+    ],
+    "url": "/assets/function-monochrome/100111.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-1.png",
+      "sha256": "a4b700bd3ec3a024f641d461e22456e6b877366e09698dc301487d0f25396366",
+      "crop": [
+        1220,
+        50,
+        32,
+        32
+      ],
+      "contentBounds": [
+        7,
+        12,
+        23,
+        21
+      ],
+      "method": "white-over-flat-background-alpha"
+    }
+  },
+  {
+    "id": 100112,
+    "name": "向上三角",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      21.33,
+      21.33
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      32,
+      32
+    ],
+    "url": "/assets/function-monochrome/100112.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-1.png",
+      "sha256": "a4b700bd3ec3a024f641d461e22456e6b877366e09698dc301487d0f25396366",
+      "crop": [
+        1336,
+        50,
+        32,
+        32
+      ],
+      "contentBounds": [
+        8,
+        9,
+        23,
+        19
+      ],
+      "method": "white-over-flat-background-alpha"
+    }
+  },
+  {
+    "id": 100113,
+    "name": "帮助圆标",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      21.33,
+      21.33
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      32,
+      32
+    ],
+    "url": "/assets/function-monochrome/100113.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-1.png",
+      "sha256": "a4b700bd3ec3a024f641d461e22456e6b877366e09698dc301487d0f25396366",
+      "crop": [
+        1453,
+        50,
+        32,
+        32
+      ],
+      "contentBounds": [
+        2,
+        2,
+        28,
+        28
+      ],
+      "method": "white-over-flat-background-alpha"
+    }
+  },
+  {
+    "id": 100114,
+    "name": "问号",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      21.33,
+      21.33
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      32,
+      32
+    ],
+    "url": "/assets/function-monochrome/100114.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-1.png",
+      "sha256": "a4b700bd3ec3a024f641d461e22456e6b877366e09698dc301487d0f25396366",
+      "crop": [
+        1569,
+        50,
+        32,
+        32
+      ],
+      "contentBounds": [
+        8,
+        2,
+        23,
+        28
+      ],
+      "method": "white-over-flat-background-alpha"
+    }
+  },
+  {
+    "id": 100115,
+    "name": "信息圆标",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      21.33,
+      21.33
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      32,
+      32
+    ],
+    "url": "/assets/function-monochrome/100115.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-1.png",
+      "sha256": "a4b700bd3ec3a024f641d461e22456e6b877366e09698dc301487d0f25396366",
+      "crop": [
+        1686,
+        50,
+        32,
+        32
+      ],
+      "contentBounds": [
+        2,
+        2,
+        28,
+        28
+      ],
+      "method": "white-over-flat-background-alpha"
+    }
+  },
+  {
+    "id": 100116,
+    "name": "信息",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      21.33,
+      21.33
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      32,
+      32
+    ],
+    "url": "/assets/function-monochrome/100116.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-1.png",
+      "sha256": "a4b700bd3ec3a024f641d461e22456e6b877366e09698dc301487d0f25396366",
+      "crop": [
+        1802,
+        50,
+        32,
+        32
+      ],
+      "contentBounds": [
+        10,
+        2,
+        19,
+        28
+      ],
+      "method": "white-over-flat-background-alpha"
+    }
+  },
+  {
+    "id": 100117,
+    "name": "笑脸圆标",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      21.33,
+      21.33
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      32,
+      32
+    ],
+    "url": "/assets/function-monochrome/100117.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-1.png",
+      "sha256": "a4b700bd3ec3a024f641d461e22456e6b877366e09698dc301487d0f25396366",
+      "crop": [
+        1919,
+        50,
+        32,
+        32
+      ],
+      "contentBounds": [
+        2,
+        2,
+        28,
+        28
+      ],
+      "method": "white-over-flat-background-alpha"
+    }
+  },
+  {
+    "id": 100118,
+    "name": "笑脸",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      21.33,
+      21.33
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      32,
+      32
+    ],
+    "url": "/assets/function-monochrome/100118.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-1.png",
+      "sha256": "a4b700bd3ec3a024f641d461e22456e6b877366e09698dc301487d0f25396366",
+      "crop": [
+        2035,
+        50,
+        32,
+        32
+      ],
+      "contentBounds": [
+        7,
+        7,
+        24,
+        24
+      ],
+      "method": "white-over-flat-background-alpha"
+    }
+  },
+  {
+    "id": 100119,
+    "name": "播放",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      21.33,
+      21.33
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      32,
+      32
+    ],
+    "url": "/assets/function-monochrome/100119.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-1.png",
+      "sha256": "a4b700bd3ec3a024f641d461e22456e6b877366e09698dc301487d0f25396366",
+      "crop": [
+        54,
+        166,
+        32,
+        32
+      ],
+      "contentBounds": [
+        3,
+        3,
+        29,
+        29
+      ],
+      "method": "white-over-flat-background-alpha"
+    }
+  },
+  {
+    "id": 100120,
+    "name": "搜索",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      21.33,
+      21.33
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      32,
+      32
+    ],
+    "url": "/assets/function-monochrome/100120.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-1.png",
+      "sha256": "a4b700bd3ec3a024f641d461e22456e6b877366e09698dc301487d0f25396366",
+      "crop": [
+        171,
+        166,
+        32,
+        32
+      ],
+      "contentBounds": [
+        4,
+        5,
+        29,
+        29
+      ],
+      "method": "white-over-flat-background-alpha"
+    }
+  },
+  {
+    "id": 100121,
+    "name": "感叹号",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      21.33,
+      21.33
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      32,
+      32
+    ],
+    "url": "/assets/function-monochrome/100121.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-1.png",
+      "sha256": "a4b700bd3ec3a024f641d461e22456e6b877366e09698dc301487d0f25396366",
+      "crop": [
+        287,
+        166,
+        32,
+        32
+      ],
+      "contentBounds": [
+        12,
+        3,
+        21,
+        29
+      ],
+      "method": "white-over-flat-background-alpha"
+    }
+  },
+  {
+    "id": 100122,
+    "name": "警告实心",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      21.33,
+      21.33
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      32,
+      32
+    ],
+    "url": "/assets/function-monochrome/100122.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-1.png",
+      "sha256": "a4b700bd3ec3a024f641d461e22456e6b877366e09698dc301487d0f25396366",
+      "crop": [
+        404,
+        166,
+        32,
+        32
+      ],
+      "contentBounds": [
+        2,
+        3,
+        29,
+        28
+      ],
+      "method": "white-over-flat-background-alpha"
+    }
+  },
+  {
+    "id": 100123,
+    "name": "警告轮廓",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      21.33,
+      21.33
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      32,
+      32
+    ],
+    "url": "/assets/function-monochrome/100123.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-1.png",
+      "sha256": "a4b700bd3ec3a024f641d461e22456e6b877366e09698dc301487d0f25396366",
+      "crop": [
+        520,
+        166,
+        32,
+        32
+      ],
+      "contentBounds": [
+        3,
+        4,
+        29,
+        27
+      ],
+      "method": "white-over-flat-background-alpha"
+    }
+  },
+  {
+    "id": 100124,
+    "name": "时钟",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      21.33,
+      21.33
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      32,
+      32
+    ],
+    "url": "/assets/function-monochrome/100124.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-1.png",
+      "sha256": "a4b700bd3ec3a024f641d461e22456e6b877366e09698dc301487d0f25396366",
+      "crop": [
+        637,
+        166,
+        32,
+        32
+      ],
+      "contentBounds": [
+        4,
+        5,
+        27,
+        27
+      ],
+      "method": "white-over-flat-background-alpha"
+    }
+  },
+  {
+    "id": 100125,
+    "name": "确认圆标",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      21.33,
+      21.33
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      32,
+      32
+    ],
+    "url": "/assets/function-monochrome/100125.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-1.png",
+      "sha256": "a4b700bd3ec3a024f641d461e22456e6b877366e09698dc301487d0f25396366",
+      "crop": [
+        753,
+        166,
+        32,
+        32
+      ],
+      "contentBounds": [
+        3,
+        3,
+        29,
+        29
+      ],
+      "method": "white-over-flat-background-alpha"
+    }
+  },
+  {
+    "id": 100126,
+    "name": "刷新",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      21.33,
+      21.33
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      32,
+      32
+    ],
+    "url": "/assets/function-monochrome/100126.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-1.png",
+      "sha256": "a4b700bd3ec3a024f641d461e22456e6b877366e09698dc301487d0f25396366",
+      "crop": [
+        870,
+        166,
+        32,
+        32
+      ],
+      "contentBounds": [
+        4,
+        5,
+        27,
+        27
+      ],
+      "method": "white-over-flat-background-alpha"
+    }
+  },
+  {
+    "id": 100127,
+    "name": "重置",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      21.33,
+      21.33
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      32,
+      32
+    ],
+    "url": "/assets/function-monochrome/100127.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-1.png",
+      "sha256": "a4b700bd3ec3a024f641d461e22456e6b877366e09698dc301487d0f25396366",
+      "crop": [
+        986,
+        166,
+        32,
+        32
+      ],
+      "contentBounds": [
+        5,
+        3,
+        27,
+        27
+      ],
+      "method": "white-over-flat-background-alpha"
+    }
+  },
+  {
+    "id": 100128,
+    "name": "定位",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      21.33,
+      21.33
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      32,
+      32
+    ],
+    "url": "/assets/function-monochrome/100128.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-1.png",
+      "sha256": "a4b700bd3ec3a024f641d461e22456e6b877366e09698dc301487d0f25396366",
+      "crop": [
+        1103,
+        166,
+        32,
+        32
+      ],
+      "contentBounds": [
+        7,
+        6,
+        24,
+        28
+      ],
+      "method": "white-over-flat-background-alpha"
+    }
+  },
+  {
+    "id": 100129,
+    "name": "圆点",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      21.33,
+      21.33
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      32,
+      32
+    ],
+    "url": "/assets/function-monochrome/100129.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-1.png",
+      "sha256": "a4b700bd3ec3a024f641d461e22456e6b877366e09698dc301487d0f25396366",
+      "crop": [
+        1220,
+        166,
+        32,
+        32
+      ],
+      "contentBounds": [
+        10,
+        11,
+        20,
+        21
+      ],
+      "method": "white-over-flat-background-alpha"
+    }
+  },
+  {
+    "id": 100130,
+    "name": "更多",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      21.33,
+      21.33
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      32,
+      32
+    ],
+    "url": "/assets/function-monochrome/100130.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-1.png",
+      "sha256": "a4b700bd3ec3a024f641d461e22456e6b877366e09698dc301487d0f25396366",
+      "crop": [
+        1336,
+        166,
+        32,
+        32
+      ],
+      "contentBounds": [
+        2,
+        12,
+        29,
+        21
+      ],
+      "method": "white-over-flat-background-alpha"
+    }
+  },
+  {
+    "id": 100131,
+    "name": "筛选",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      21.33,
+      21.33
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      32,
+      32
+    ],
+    "url": "/assets/function-monochrome/100131.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-1.png",
+      "sha256": "a4b700bd3ec3a024f641d461e22456e6b877366e09698dc301487d0f25396366",
+      "crop": [
+        1453,
+        166,
+        32,
+        32
+      ],
+      "contentBounds": [
+        5,
+        6,
+        25,
+        28
+      ],
+      "method": "white-over-flat-background-alpha"
+    }
+  },
+  {
+    "id": 100132,
+    "name": "筛选列表",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      21.33,
+      21.33
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      32,
+      32
+    ],
+    "url": "/assets/function-monochrome/100132.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-1.png",
+      "sha256": "a4b700bd3ec3a024f641d461e22456e6b877366e09698dc301487d0f25396366",
+      "crop": [
+        1569,
+        166,
+        32,
+        32
+      ],
+      "contentBounds": [
+        5,
+        6,
+        26,
+        28
+      ],
+      "method": "white-over-flat-background-alpha"
+    }
+  },
+  {
+    "id": 100133,
+    "name": "纵向排序",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      21.33,
+      21.33
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      32,
+      32
+    ],
+    "url": "/assets/function-monochrome/100133.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-1.png",
+      "sha256": "a4b700bd3ec3a024f641d461e22456e6b877366e09698dc301487d0f25396366",
+      "crop": [
+        1686,
+        166,
+        32,
+        32
+      ],
+      "contentBounds": [
+        5,
+        6,
+        25,
+        26
+      ],
+      "method": "white-over-flat-background-alpha"
+    }
+  },
+  {
+    "id": 100134,
+    "name": "横向交换",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      21.33,
+      21.33
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      32,
+      32
+    ],
+    "url": "/assets/function-monochrome/100134.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-1.png",
+      "sha256": "a4b700bd3ec3a024f641d461e22456e6b877366e09698dc301487d0f25396366",
+      "crop": [
+        1802,
+        166,
+        32,
+        32
+      ],
+      "contentBounds": [
+        5,
+        6,
+        26,
+        26
+      ],
+      "method": "white-over-flat-background-alpha"
+    }
+  },
+  {
+    "id": 100135,
+    "name": "放大",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      21.33,
+      21.33
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      32,
+      32
+    ],
+    "url": "/assets/function-monochrome/100135.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-1.png",
+      "sha256": "a4b700bd3ec3a024f641d461e22456e6b877366e09698dc301487d0f25396366",
+      "crop": [
+        1919,
+        166,
+        32,
+        32
+      ],
+      "contentBounds": [
+        3,
+        4,
+        28,
+        29
+      ],
+      "method": "white-over-flat-background-alpha"
+    }
+  },
+  {
+    "id": 100136,
+    "name": "缩小",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      21.33,
+      21.33
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      32,
+      32
+    ],
+    "url": "/assets/function-monochrome/100136.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-1.png",
+      "sha256": "a4b700bd3ec3a024f641d461e22456e6b877366e09698dc301487d0f25396366",
+      "crop": [
+        2035,
+        166,
+        32,
+        32
+      ],
+      "contentBounds": [
+        3,
+        4,
+        28,
+        29
+      ],
+      "method": "white-over-flat-background-alpha"
+    }
+  },
+  {
+    "id": 100137,
+    "name": "四角星",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      21.33,
+      21.33
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      32,
+      32
+    ],
+    "url": "/assets/function-monochrome/100137.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-2.png",
+      "sha256": "2e47c480b500c1002aa2f96eea8bbd81491d8d3ade917a60c602e6e06b896a94",
+      "crop": [
+        52,
+        47,
+        32,
+        32
+      ],
+      "contentBounds": [
+        3,
+        2,
+        29,
+        28
+      ],
+      "method": "white-over-flat-background-alpha"
+    }
+  },
+  {
+    "id": 100138,
+    "name": "五角星",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      21.33,
+      21.33
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      32,
+      32
+    ],
+    "url": "/assets/function-monochrome/100138.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-2.png",
+      "sha256": "2e47c480b500c1002aa2f96eea8bbd81491d8d3ade917a60c602e6e06b896a94",
+      "crop": [
+        169,
+        47,
+        32,
+        32
+      ],
+      "contentBounds": [
+        2,
+        2,
+        29,
+        28
+      ],
+      "method": "white-over-flat-background-alpha"
+    }
+  },
+  {
+    "id": 100139,
+    "name": "闪电",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      21.33,
+      21.33
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      32,
+      32
+    ],
+    "url": "/assets/function-monochrome/100139.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-2.png",
+      "sha256": "2e47c480b500c1002aa2f96eea8bbd81491d8d3ade917a60c602e6e06b896a94",
+      "crop": [
+        285,
+        47,
+        32,
+        32
+      ],
+      "contentBounds": [
+        7,
+        4,
+        25,
+        27
+      ],
+      "method": "white-over-flat-background-alpha"
+    }
+  },
+  {
+    "id": 100140,
+    "name": "人物",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      21.33,
+      21.33
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      32,
+      32
+    ],
+    "url": "/assets/function-monochrome/100140.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-2.png",
+      "sha256": "2e47c480b500c1002aa2f96eea8bbd81491d8d3ade917a60c602e6e06b896a94",
+      "crop": [
+        402,
+        47,
+        32,
+        32
+      ],
+      "contentBounds": [
+        4,
+        3,
+        27,
+        28
+      ],
+      "method": "white-over-flat-background-alpha"
+    }
+  },
+  {
+    "id": 100141,
+    "name": "感叹号圆底",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      32,
+      32
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      48,
+      48
+    ],
+    "url": "/assets/function-monochrome/100141.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-3.png",
+      "sha256": "5a812b3b6aeeb8cb0b421cd74875df6b13767f98509b01fc341e4545a2df5664",
+      "crop": [
+        36,
+        34,
+        48,
+        48
+      ],
+      "contentBounds": [
+        4,
+        4,
+        44,
+        43
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  },
+  {
+    "id": 100142,
+    "name": "感叹号圆环",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      32,
+      32
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      48,
+      48
+    ],
+    "url": "/assets/function-monochrome/100142.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-3.png",
+      "sha256": "5a812b3b6aeeb8cb0b421cd74875df6b13767f98509b01fc341e4545a2df5664",
+      "crop": [
+        153,
+        34,
+        48,
+        48
+      ],
+      "contentBounds": [
+        4,
+        4,
+        43,
+        43
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  },
+  {
+    "id": 100143,
+    "name": "水滴圆环",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      32,
+      32
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      48,
+      48
+    ],
+    "url": "/assets/function-monochrome/100143.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-3.png",
+      "sha256": "5a812b3b6aeeb8cb0b421cd74875df6b13767f98509b01fc341e4545a2df5664",
+      "crop": [
+        269,
+        34,
+        48,
+        48
+      ],
+      "contentBounds": [
+        6,
+        5,
+        42,
+        42
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  },
+  {
+    "id": 100144,
+    "name": "搜索下划线",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      32,
+      32
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      48,
+      48
+    ],
+    "url": "/assets/function-monochrome/100144.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-3.png",
+      "sha256": "5a812b3b6aeeb8cb0b421cd74875df6b13767f98509b01fc341e4545a2df5664",
+      "crop": [
+        386,
+        34,
+        48,
+        48
+      ],
+      "contentBounds": [
+        7,
+        6,
+        39,
+        42
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  },
+  {
+    "id": 100145,
+    "name": "用户",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      32,
+      32
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      48,
+      48
+    ],
+    "url": "/assets/function-monochrome/100145.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-3.png",
+      "sha256": "5a812b3b6aeeb8cb0b421cd74875df6b13767f98509b01fc341e4545a2df5664",
+      "crop": [
+        502,
+        34,
+        48,
+        48
+      ],
+      "contentBounds": [
+        11,
+        5,
+        37,
+        42
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  },
+  {
+    "id": 100146,
+    "name": "用户组",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      32,
+      32
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      48,
+      48
+    ],
+    "url": "/assets/function-monochrome/100146.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-3.png",
+      "sha256": "5a812b3b6aeeb8cb0b421cd74875df6b13767f98509b01fc341e4545a2df5664",
+      "crop": [
+        619,
+        34,
+        48,
+        48
+      ],
+      "contentBounds": [
+        4,
+        7,
+        42,
+        40
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  },
+  {
+    "id": 100147,
+    "name": "双下箭头",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      32,
+      32
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      48,
+      48
+    ],
+    "url": "/assets/function-monochrome/100147.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-3.png",
+      "sha256": "5a812b3b6aeeb8cb0b421cd74875df6b13767f98509b01fc341e4545a2df5664",
+      "crop": [
+        735,
+        34,
+        48,
+        48
+      ],
+      "contentBounds": [
+        10,
+        10,
+        38,
+        38
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  },
+  {
+    "id": 100148,
+    "name": "双上箭头",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      32,
+      32
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      48,
+      48
+    ],
+    "url": "/assets/function-monochrome/100148.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-3.png",
+      "sha256": "5a812b3b6aeeb8cb0b421cd74875df6b13767f98509b01fc341e4545a2df5664",
+      "crop": [
+        852,
+        34,
+        48,
+        48
+      ],
+      "contentBounds": [
+        10,
+        9,
+        37,
+        36
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  },
+  {
+    "id": 100149,
+    "name": "叠页加号",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      32,
+      32
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      48,
+      48
+    ],
+    "url": "/assets/function-monochrome/100149.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-3.png",
+      "sha256": "5a812b3b6aeeb8cb0b421cd74875df6b13767f98509b01fc341e4545a2df5664",
+      "crop": [
+        968,
+        34,
+        48,
+        48
+      ],
+      "contentBounds": [
+        6,
+        4,
+        43,
+        42
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  },
+  {
+    "id": 100150,
+    "name": "叠页减号",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      32,
+      32
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      48,
+      48
+    ],
+    "url": "/assets/function-monochrome/100150.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-3.png",
+      "sha256": "5a812b3b6aeeb8cb0b421cd74875df6b13767f98509b01fc341e4545a2df5664",
+      "crop": [
+        1085,
+        34,
+        48,
+        48
+      ],
+      "contentBounds": [
+        5,
+        4,
+        42,
+        42
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  },
+  {
+    "id": 100151,
+    "name": "四向星标",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      42.67,
+      42.67
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      64,
+      64
+    ],
+    "url": "/assets/function-monochrome/100151.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/100151-corrected.png",
+      "sha256": "3c575c9180e0e7dc3d1823cad0351bf52fcf52628cd1835dba1f68cde165a533",
+      "crop": [
+        36,
+        29,
+        64,
+        64
+      ],
+      "contentBounds": [
+        6,
+        5,
+        58,
+        58
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  },
+  {
+    "id": 100152,
+    "name": "关闭大号",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      42.67,
+      42.67
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      64,
+      64
+    ],
+    "url": "/assets/function-monochrome/100152.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-4-obscured.png",
+      "sha256": "28fe5a3d5da9ff69acd2893f79ab83ca5caf359a753a9ab995699420f480a004",
+      "crop": [
+        146,
+        24,
+        64,
+        64
+      ],
+      "contentBounds": [
+        12,
+        13,
+        50,
+        51
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  },
+  {
+    "id": 100153,
+    "name": "勾选大号",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      42.67,
+      42.67
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      64,
+      64
+    ],
+    "url": "/assets/function-monochrome/100153.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-4-obscured.png",
+      "sha256": "28fe5a3d5da9ff69acd2893f79ab83ca5caf359a753a9ab995699420f480a004",
+      "crop": [
+        262,
+        24,
+        64,
+        64
+      ],
+      "contentBounds": [
+        11,
+        17,
+        53,
+        46
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  },
+  {
+    "id": 100154,
+    "name": "交叉标记",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      42.67,
+      42.67
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      64,
+      64
+    ],
+    "url": "/assets/function-monochrome/100154.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-4-obscured.png",
+      "sha256": "28fe5a3d5da9ff69acd2893f79ab83ca5caf359a753a9ab995699420f480a004",
+      "crop": [
+        379,
+        24,
+        64,
+        64
+      ],
+      "contentBounds": [
+        13,
+        15,
+        52,
+        53
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  },
+  {
+    "id": 100155,
+    "name": "尖角勾选",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      42.67,
+      42.67
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      64,
+      64
+    ],
+    "url": "/assets/function-monochrome/100155.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-5.png",
+      "sha256": "3dcce10a89b586b912fc34a037c519782c8b460d61585299bc65e70dec32ea2e",
+      "crop": [
+        38,
+        29,
+        64,
+        64
+      ],
+      "contentBounds": [
+        11,
+        12,
+        55,
+        49
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  },
+  {
+    "id": 100156,
+    "name": "加号大号",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      42.67,
+      42.67
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      64,
+      64
+    ],
+    "url": "/assets/function-monochrome/100156.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-5.png",
+      "sha256": "3dcce10a89b586b912fc34a037c519782c8b460d61585299bc65e70dec32ea2e",
+      "crop": [
+        155,
+        29,
+        64,
+        64
+      ],
+      "contentBounds": [
+        11,
+        11,
+        53,
+        54
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  },
+  {
+    "id": 100157,
+    "name": "减号大号",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      42.67,
+      42.67
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      64,
+      64
+    ],
+    "url": "/assets/function-monochrome/100157.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-5.png",
+      "sha256": "3dcce10a89b586b912fc34a037c519782c8b460d61585299bc65e70dec32ea2e",
+      "crop": [
+        271,
+        29,
+        64,
+        64
+      ],
+      "contentBounds": [
+        11,
+        28,
+        53,
+        37
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  },
+  {
+    "id": 100158,
+    "name": "更多大号",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      42.67,
+      42.67
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      64,
+      64
+    ],
+    "url": "/assets/function-monochrome/100158.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-5.png",
+      "sha256": "3dcce10a89b586b912fc34a037c519782c8b460d61585299bc65e70dec32ea2e",
+      "crop": [
+        388,
+        29,
+        64,
+        64
+      ],
+      "contentBounds": [
+        11,
+        26,
+        52,
+        39
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  },
+  {
+    "id": 100159,
+    "name": "更多圆底",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      42.67,
+      42.67
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      64,
+      64
+    ],
+    "url": "/assets/function-monochrome/100159.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-5.png",
+      "sha256": "3dcce10a89b586b912fc34a037c519782c8b460d61585299bc65e70dec32ea2e",
+      "crop": [
+        504,
+        29,
+        64,
+        64
+      ],
+      "contentBounds": [
+        11,
+        12,
+        53,
+        53
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  },
+  {
+    "id": 100160,
+    "name": "更多气泡",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      42.67,
+      42.67
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      64,
+      64
+    ],
+    "url": "/assets/function-monochrome/100160.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-5.png",
+      "sha256": "3dcce10a89b586b912fc34a037c519782c8b460d61585299bc65e70dec32ea2e",
+      "crop": [
+        621,
+        29,
+        64,
+        64
+      ],
+      "contentBounds": [
+        9,
+        12,
+        54,
+        53
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  },
+  {
+    "id": 100161,
+    "name": "齿轮实心",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      42.67,
+      42.67
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      64,
+      64
+    ],
+    "url": "/assets/function-monochrome/100161.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-5.png",
+      "sha256": "3dcce10a89b586b912fc34a037c519782c8b460d61585299bc65e70dec32ea2e",
+      "crop": [
+        737,
+        29,
+        64,
+        64
+      ],
+      "contentBounds": [
+        8,
+        10,
+        56,
+        55
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  },
+  {
+    "id": 100162,
+    "name": "齿轮圆心",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      42.67,
+      42.67
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      64,
+      64
+    ],
+    "url": "/assets/function-monochrome/100162.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-5.png",
+      "sha256": "3dcce10a89b586b912fc34a037c519782c8b460d61585299bc65e70dec32ea2e",
+      "crop": [
+        854,
+        29,
+        64,
+        64
+      ],
+      "contentBounds": [
+        7,
+        10,
+        56,
+        55
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  },
+  {
+    "id": 100163,
+    "name": "帮助圆环",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      42.67,
+      42.67
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      64,
+      64
+    ],
+    "url": "/assets/function-monochrome/100163.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-5.png",
+      "sha256": "3dcce10a89b586b912fc34a037c519782c8b460d61585299bc65e70dec32ea2e",
+      "crop": [
+        970,
+        29,
+        64,
+        64
+      ],
+      "contentBounds": [
+        8,
+        9,
+        56,
+        57
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  },
+  {
+    "id": 100164,
+    "name": "信息圆环",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      42.67,
+      42.67
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      64,
+      64
+    ],
+    "url": "/assets/function-monochrome/100164.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-5.png",
+      "sha256": "3dcce10a89b586b912fc34a037c519782c8b460d61585299bc65e70dec32ea2e",
+      "crop": [
+        1087,
+        29,
+        64,
+        64
+      ],
+      "contentBounds": [
+        7,
+        9,
+        56,
+        57
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  },
+  {
+    "id": 100165,
+    "name": "用户圆环",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      42.67,
+      42.67
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      64,
+      64
+    ],
+    "url": "/assets/function-monochrome/100165.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-5.png",
+      "sha256": "3dcce10a89b586b912fc34a037c519782c8b460d61585299bc65e70dec32ea2e",
+      "crop": [
+        1203,
+        29,
+        64,
+        64
+      ],
+      "contentBounds": [
+        8,
+        9,
+        56,
+        57
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  },
+  {
+    "id": 100166,
+    "name": "前进圆环",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      42.67,
+      42.67
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      64,
+      64
+    ],
+    "url": "/assets/function-monochrome/100166.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-5.png",
+      "sha256": "3dcce10a89b586b912fc34a037c519782c8b460d61585299bc65e70dec32ea2e",
+      "crop": [
+        1320,
+        29,
+        64,
+        64
+      ],
+      "contentBounds": [
+        7,
+        9,
+        56,
+        57
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  },
+  {
+    "id": 100167,
+    "name": "定位大号",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      42.67,
+      42.67
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      64,
+      64
+    ],
+    "url": "/assets/function-monochrome/100167.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-5.png",
+      "sha256": "3dcce10a89b586b912fc34a037c519782c8b460d61585299bc65e70dec32ea2e",
+      "crop": [
+        1436,
+        29,
+        64,
+        64
+      ],
+      "contentBounds": [
+        15,
+        12,
+        48,
+        55
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  },
+  {
+    "id": 100168,
+    "name": "钥匙",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      42.67,
+      42.67
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      64,
+      64
+    ],
+    "url": "/assets/function-monochrome/100168.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-5.png",
+      "sha256": "3dcce10a89b586b912fc34a037c519782c8b460d61585299bc65e70dec32ea2e",
+      "crop": [
+        1553,
+        29,
+        64,
+        64
+      ],
+      "contentBounds": [
+        22,
+        12,
+        42,
+        53
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  },
+  {
+    "id": 100169,
+    "name": "锁定",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      42.67,
+      42.67
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      64,
+      64
+    ],
+    "url": "/assets/function-monochrome/100169.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-5.png",
+      "sha256": "3dcce10a89b586b912fc34a037c519782c8b460d61585299bc65e70dec32ea2e",
+      "crop": [
+        1669,
+        29,
+        64,
+        64
+      ],
+      "contentBounds": [
+        15,
+        12,
+        48,
+        53
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  },
+  {
+    "id": 100170,
+    "name": "解锁",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      42.67,
+      42.67
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      64,
+      64
+    ],
+    "url": "/assets/function-monochrome/100170.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-5.png",
+      "sha256": "3dcce10a89b586b912fc34a037c519782c8b460d61585299bc65e70dec32ea2e",
+      "crop": [
+        1786,
+        29,
+        64,
+        64
+      ],
+      "contentBounds": [
+        15,
+        9,
+        48,
+        53
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  },
+  {
+    "id": 100171,
+    "name": "右转箭头",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      42.67,
+      42.67
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      64,
+      64
+    ],
+    "url": "/assets/function-monochrome/100171.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-5.png",
+      "sha256": "3dcce10a89b586b912fc34a037c519782c8b460d61585299bc65e70dec32ea2e",
+      "crop": [
+        1902,
+        29,
+        64,
+        64
+      ],
+      "contentBounds": [
+        13,
+        15,
+        54,
+        51
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  },
+  {
+    "id": 100172,
+    "name": "左转箭头",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      42.67,
+      42.67
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      64,
+      64
+    ],
+    "url": "/assets/function-monochrome/100172.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-5.png",
+      "sha256": "3dcce10a89b586b912fc34a037c519782c8b460d61585299bc65e70dec32ea2e",
+      "crop": [
+        2019,
+        29,
+        64,
+        64
+      ],
+      "contentBounds": [
+        9,
+        15,
+        50,
+        51
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  },
+  {
+    "id": 100173,
+    "name": "循环箭头",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      42.67,
+      42.67
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      64,
+      64
+    ],
+    "url": "/assets/function-monochrome/100173.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-5.png",
+      "sha256": "3dcce10a89b586b912fc34a037c519782c8b460d61585299bc65e70dec32ea2e",
+      "crop": [
+        38,
+        145,
+        64,
+        64
+      ],
+      "contentBounds": [
+        5,
+        10,
+        59,
+        56
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  },
+  {
+    "id": 100174,
+    "name": "刷新大号",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      42.67,
+      42.67
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      64,
+      64
+    ],
+    "url": "/assets/function-monochrome/100174.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-5.png",
+      "sha256": "3dcce10a89b586b912fc34a037c519782c8b460d61585299bc65e70dec32ea2e",
+      "crop": [
+        155,
+        145,
+        64,
+        64
+      ],
+      "contentBounds": [
+        11,
+        12,
+        52,
+        54
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  },
+  {
+    "id": 100175,
+    "name": "垃圾桶实心",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      42.67,
+      42.67
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      64,
+      64
+    ],
+    "url": "/assets/function-monochrome/100175.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-5.png",
+      "sha256": "3dcce10a89b586b912fc34a037c519782c8b460d61585299bc65e70dec32ea2e",
+      "crop": [
+        271,
+        145,
+        64,
+        64
+      ],
+      "contentBounds": [
+        16,
+        12,
+        48,
+        53
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  },
+  {
+    "id": 100176,
+    "name": "垃圾桶轮廓",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      42.67,
+      42.67
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      64,
+      64
+    ],
+    "url": "/assets/function-monochrome/100176.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-5.png",
+      "sha256": "3dcce10a89b586b912fc34a037c519782c8b460d61585299bc65e70dec32ea2e",
+      "crop": [
+        388,
+        145,
+        64,
+        64
+      ],
+      "contentBounds": [
+        12,
+        11,
+        51,
+        54
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  },
+  {
+    "id": 100177,
+    "name": "链接",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      42.67,
+      42.67
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      64,
+      64
+    ],
+    "url": "/assets/function-monochrome/100177.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-5.png",
+      "sha256": "3dcce10a89b586b912fc34a037c519782c8b460d61585299bc65e70dec32ea2e",
+      "crop": [
+        504,
+        145,
+        64,
+        64
+      ],
+      "contentBounds": [
+        8,
+        19,
+        56,
+        47
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  },
+  {
+    "id": 100178,
+    "name": "断开链接",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      42.67,
+      42.67
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      64,
+      64
+    ],
+    "url": "/assets/function-monochrome/100178.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-5.png",
+      "sha256": "3dcce10a89b586b912fc34a037c519782c8b460d61585299bc65e70dec32ea2e",
+      "crop": [
+        621,
+        145,
+        64,
+        64
+      ],
+      "contentBounds": [
+        6,
+        9,
+        57,
+        57
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  },
+  {
+    "id": 100179,
+    "name": "纵向排序大号",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      42.67,
+      42.67
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      64,
+      64
+    ],
+    "url": "/assets/function-monochrome/100179.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-5.png",
+      "sha256": "3dcce10a89b586b912fc34a037c519782c8b460d61585299bc65e70dec32ea2e",
+      "crop": [
+        737,
+        145,
+        64,
+        64
+      ],
+      "contentBounds": [
+        10,
+        12,
+        54,
+        54
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  },
+  {
+    "id": 100180,
+    "name": "横向交换大号",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      42.67,
+      42.67
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      64,
+      64
+    ],
+    "url": "/assets/function-monochrome/100180.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-5.png",
+      "sha256": "3dcce10a89b586b912fc34a037c519782c8b460d61585299bc65e70dec32ea2e",
+      "crop": [
+        854,
+        145,
+        64,
+        64
+      ],
+      "contentBounds": [
+        11,
+        12,
+        52,
+        55
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  },
+  {
+    "id": 100181,
+    "name": "播放三角",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      42.67,
+      42.67
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      64,
+      64
+    ],
+    "url": "/assets/function-monochrome/100181.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-5.png",
+      "sha256": "3dcce10a89b586b912fc34a037c519782c8b460d61585299bc65e70dec32ea2e",
+      "crop": [
+        970,
+        145,
+        64,
+        64
+      ],
+      "contentBounds": [
+        18,
+        15,
+        49,
+        51
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  },
+  {
+    "id": 100182,
+    "name": "停止方块",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      42.67,
+      42.67
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      64,
+      64
+    ],
+    "url": "/assets/function-monochrome/100182.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-5.png",
+      "sha256": "3dcce10a89b586b912fc34a037c519782c8b460d61585299bc65e70dec32ea2e",
+      "crop": [
+        1087,
+        145,
+        64,
+        64
+      ],
+      "contentBounds": [
+        14,
+        16,
+        49,
+        50
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  },
+  {
+    "id": 100183,
+    "name": "点赞轮廓",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      42.67,
+      42.67
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      64,
+      64
+    ],
+    "url": "/assets/function-monochrome/100183.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-5.png",
+      "sha256": "3dcce10a89b586b912fc34a037c519782c8b460d61585299bc65e70dec32ea2e",
+      "crop": [
+        1203,
+        145,
+        64,
+        64
+      ],
+      "contentBounds": [
+        10,
+        9,
+        54,
+        53
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  },
+  {
+    "id": 100184,
+    "name": "点赞实心",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      42.67,
+      42.67
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      64,
+      64
+    ],
+    "url": "/assets/function-monochrome/100184.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-5.png",
+      "sha256": "3dcce10a89b586b912fc34a037c519782c8b460d61585299bc65e70dec32ea2e",
+      "crop": [
+        1320,
+        145,
+        64,
+        64
+      ],
+      "contentBounds": [
+        10,
+        9,
+        54,
+        53
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  },
+  {
+    "id": 100185,
+    "name": "爱心轮廓",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      42.67,
+      42.67
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      64,
+      64
+    ],
+    "url": "/assets/function-monochrome/100185.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-5.png",
+      "sha256": "3dcce10a89b586b912fc34a037c519782c8b460d61585299bc65e70dec32ea2e",
+      "crop": [
+        1436,
+        145,
+        64,
+        64
+      ],
+      "contentBounds": [
+        8,
+        14,
+        56,
+        56
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  },
+  {
+    "id": 100186,
+    "name": "爱心实心",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      42.67,
+      42.67
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      64,
+      64
+    ],
+    "url": "/assets/function-monochrome/100186.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-5.png",
+      "sha256": "3dcce10a89b586b912fc34a037c519782c8b460d61585299bc65e70dec32ea2e",
+      "crop": [
+        1553,
+        145,
+        64,
+        64
+      ],
+      "contentBounds": [
+        5,
+        12,
+        58,
+        57
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  },
+  {
+    "id": 100187,
+    "name": "五角星轮廓",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      42.67,
+      42.67
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      64,
+      64
+    ],
+    "url": "/assets/function-monochrome/100187.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-5.png",
+      "sha256": "3dcce10a89b586b912fc34a037c519782c8b460d61585299bc65e70dec32ea2e",
+      "crop": [
+        1669,
+        145,
+        64,
+        64
+      ],
+      "contentBounds": [
+        7,
+        8,
+        57,
+        56
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  },
+  {
+    "id": 100188,
+    "name": "五角星实心",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      42.67,
+      42.67
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      64,
+      64
+    ],
+    "url": "/assets/function-monochrome/100188.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-5.png",
+      "sha256": "3dcce10a89b586b912fc34a037c519782c8b460d61585299bc65e70dec32ea2e",
+      "crop": [
+        1786,
+        145,
+        64,
+        64
+      ],
+      "contentBounds": [
+        4,
+        6,
+        59,
+        58
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  },
+  {
+    "id": 100189,
+    "name": "隐藏",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      42.67,
+      42.67
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      64,
+      64
+    ],
+    "url": "/assets/function-monochrome/100189.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-5.png",
+      "sha256": "3dcce10a89b586b912fc34a037c519782c8b460d61585299bc65e70dec32ea2e",
+      "crop": [
+        1902,
+        145,
+        64,
+        64
+      ],
+      "contentBounds": [
+        8,
+        16,
+        56,
+        50
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  },
+  {
+    "id": 100190,
+    "name": "显示",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      42.67,
+      42.67
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      64,
+      64
+    ],
+    "url": "/assets/function-monochrome/100190.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-5.png",
+      "sha256": "3dcce10a89b586b912fc34a037c519782c8b460d61585299bc65e70dec32ea2e",
+      "crop": [
+        2019,
+        145,
+        64,
+        64
+      ],
+      "contentBounds": [
+        7,
+        16,
+        56,
+        50
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  },
+  {
+    "id": 100191,
+    "name": "礼物",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      42.67,
+      42.67
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      64,
+      64
+    ],
+    "url": "/assets/function-monochrome/100191.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-5.png",
+      "sha256": "3dcce10a89b586b912fc34a037c519782c8b460d61585299bc65e70dec32ea2e",
+      "crop": [
+        38,
+        261,
+        64,
+        64
+      ],
+      "contentBounds": [
+        9,
+        10,
+        54,
+        56
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  },
+  {
+    "id": 100192,
+    "name": "礼物勾选",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      42.67,
+      42.67
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      64,
+      64
+    ],
+    "url": "/assets/function-monochrome/100192.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-5.png",
+      "sha256": "3dcce10a89b586b912fc34a037c519782c8b460d61585299bc65e70dec32ea2e",
+      "crop": [
+        155,
+        261,
+        64,
+        64
+      ],
+      "contentBounds": [
+        9,
+        10,
+        54,
+        56
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  },
+  {
+    "id": 100193,
+    "name": "四宫格",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      42.67,
+      42.67
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      64,
+      64
+    ],
+    "url": "/assets/function-monochrome/100193.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-5.png",
+      "sha256": "3dcce10a89b586b912fc34a037c519782c8b460d61585299bc65e70dec32ea2e",
+      "crop": [
+        271,
+        261,
+        64,
+        64
+      ],
+      "contentBounds": [
+        9,
+        11,
+        54,
+        56
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  },
+  {
+    "id": 100194,
+    "name": "四宫格勾选",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      42.67,
+      42.67
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      64,
+      64
+    ],
+    "url": "/assets/function-monochrome/100194.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-5.png",
+      "sha256": "3dcce10a89b586b912fc34a037c519782c8b460d61585299bc65e70dec32ea2e",
+      "crop": [
+        388,
+        261,
+        64,
+        64
+      ],
+      "contentBounds": [
+        9,
+        10,
+        58,
+        56
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  },
+  {
+    "id": 100195,
+    "name": "四宫格搜索",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      42.67,
+      42.67
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      64,
+      64
+    ],
+    "url": "/assets/function-monochrome/100195.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-5.png",
+      "sha256": "3dcce10a89b586b912fc34a037c519782c8b460d61585299bc65e70dec32ea2e",
+      "crop": [
+        504,
+        261,
+        64,
+        64
+      ],
+      "contentBounds": [
+        11,
+        13,
+        57,
+        58
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  },
+  {
+    "id": 100196,
+    "name": "九宫格",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      42.67,
+      42.67
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      64,
+      64
+    ],
+    "url": "/assets/function-monochrome/100196.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-5.png",
+      "sha256": "3dcce10a89b586b912fc34a037c519782c8b460d61585299bc65e70dec32ea2e",
+      "crop": [
+        621,
+        261,
+        64,
+        64
+      ],
+      "contentBounds": [
+        10,
+        12,
+        53,
+        55
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  },
+  {
+    "id": 100197,
+    "name": "单人标记",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      42.67,
+      42.67
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      64,
+      64
+    ],
+    "url": "/assets/function-monochrome/100197.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-5.png",
+      "sha256": "3dcce10a89b586b912fc34a037c519782c8b460d61585299bc65e70dec32ea2e",
+      "crop": [
+        737,
+        261,
+        64,
+        64
+      ],
+      "contentBounds": [
+        16,
+        10,
+        47,
+        59
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  },
+  {
+    "id": 100198,
+    "name": "双人标记",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      42.67,
+      42.67
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      64,
+      64
+    ],
+    "url": "/assets/function-monochrome/100198.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-5.png",
+      "sha256": "3dcce10a89b586b912fc34a037c519782c8b460d61585299bc65e70dec32ea2e",
+      "crop": [
+        854,
+        261,
+        64,
+        64
+      ],
+      "contentBounds": [
+        9,
+        10,
+        54,
+        59
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  },
+  {
+    "id": 100199,
+    "name": "人物搜索",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      42.67,
+      42.67
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      64,
+      64
+    ],
+    "url": "/assets/function-monochrome/100199.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-5.png",
+      "sha256": "3dcce10a89b586b912fc34a037c519782c8b460d61585299bc65e70dec32ea2e",
+      "crop": [
+        970,
+        261,
+        64,
+        64
+      ],
+      "contentBounds": [
+        10,
+        8,
+        58,
+        60
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  },
+  {
+    "id": 100200,
+    "name": "列表搜索",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      42.67,
+      42.67
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      64,
+      64
+    ],
+    "url": "/assets/function-monochrome/100200.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-5.png",
+      "sha256": "3dcce10a89b586b912fc34a037c519782c8b460d61585299bc65e70dec32ea2e",
+      "crop": [
+        1087,
+        261,
+        64,
+        64
+      ],
+      "contentBounds": [
+        11,
+        18,
+        57,
+        54
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  },
+  {
+    "id": 100201,
+    "name": "文档",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      42.67,
+      42.67
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      64,
+      64
+    ],
+    "url": "/assets/function-monochrome/100201.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-5.png",
+      "sha256": "3dcce10a89b586b912fc34a037c519782c8b460d61585299bc65e70dec32ea2e",
+      "crop": [
+        1203,
+        261,
+        64,
+        64
+      ],
+      "contentBounds": [
+        11,
+        10,
+        53,
+        58
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  },
+  {
+    "id": 100202,
+    "name": "书签",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      42.67,
+      42.67
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      64,
+      64
+    ],
+    "url": "/assets/function-monochrome/100202.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-5.png",
+      "sha256": "3dcce10a89b586b912fc34a037c519782c8b460d61585299bc65e70dec32ea2e",
+      "crop": [
+        1320,
+        261,
+        64,
+        64
+      ],
+      "contentBounds": [
+        12,
+        11,
+        50,
+        58
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  },
+  {
+    "id": 100203,
+    "name": "焦点",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      42.67,
+      42.67
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      64,
+      64
+    ],
+    "url": "/assets/function-monochrome/100203.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-5.png",
+      "sha256": "3dcce10a89b586b912fc34a037c519782c8b460d61585299bc65e70dec32ea2e",
+      "crop": [
+        1436,
+        261,
+        64,
+        64
+      ],
+      "contentBounds": [
+        9,
+        11,
+        54,
+        56
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  },
+  {
+    "id": 100204,
+    "name": "保存",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      42.67,
+      42.67
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      64,
+      64
+    ],
+    "url": "/assets/function-monochrome/100204.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-5.png",
+      "sha256": "3dcce10a89b586b912fc34a037c519782c8b460d61585299bc65e70dec32ea2e",
+      "crop": [
+        1553,
+        261,
+        64,
+        64
+      ],
+      "contentBounds": [
+        11,
+        13,
+        52,
+        54
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  },
+  {
+    "id": 100205,
+    "name": "图钉轮廓",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      42.67,
+      42.67
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      64,
+      64
+    ],
+    "url": "/assets/function-monochrome/100205.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-5.png",
+      "sha256": "3dcce10a89b586b912fc34a037c519782c8b460d61585299bc65e70dec32ea2e",
+      "crop": [
+        1669,
+        261,
+        64,
+        64
+      ],
+      "contentBounds": [
+        11,
+        10,
+        56,
+        54
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  },
+  {
+    "id": 100206,
+    "name": "图钉实心",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      42.67,
+      42.67
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      64,
+      64
+    ],
+    "url": "/assets/function-monochrome/100206.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-5.png",
+      "sha256": "3dcce10a89b586b912fc34a037c519782c8b460d61585299bc65e70dec32ea2e",
+      "crop": [
+        1786,
+        261,
+        64,
+        64
+      ],
+      "contentBounds": [
+        13,
+        13,
+        50,
+        58
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  },
+  {
+    "id": 100207,
+    "name": "手掌",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      42.67,
+      42.67
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      64,
+      64
+    ],
+    "url": "/assets/function-monochrome/100207.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-5.png",
+      "sha256": "3dcce10a89b586b912fc34a037c519782c8b460d61585299bc65e70dec32ea2e",
+      "crop": [
+        1902,
+        261,
+        64,
+        64
+      ],
+      "contentBounds": [
+        9,
+        13,
+        54,
+        54
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  },
+  {
+    "id": 100208,
+    "name": "画笔",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      42.67,
+      42.67
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      64,
+      64
+    ],
+    "url": "/assets/function-monochrome/100208.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-5.png",
+      "sha256": "3dcce10a89b586b912fc34a037c519782c8b460d61585299bc65e70dec32ea2e",
+      "crop": [
+        2019,
+        261,
+        64,
+        64
+      ],
+      "contentBounds": [
+        7,
+        10,
+        56,
+        55
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  },
+  {
+    "id": 100209,
+    "name": "橡皮擦",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      42.67,
+      42.67
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      64,
+      64
+    ],
+    "url": "/assets/function-monochrome/100209.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-6.png",
+      "sha256": "bd3610c5c8e5a965bc0bf0033adcf57f4acec5bfbee36f63a41e33e30c255616",
+      "crop": [
+        36,
+        27,
+        64,
+        64
+      ],
+      "contentBounds": [
+        10,
+        12,
+        52,
+        54
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  },
+  {
+    "id": 100210,
+    "name": "记号笔",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      42.67,
+      42.67
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      64,
+      64
+    ],
+    "url": "/assets/function-monochrome/100210.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-6.png",
+      "sha256": "bd3610c5c8e5a965bc0bf0033adcf57f4acec5bfbee36f63a41e33e30c255616",
+      "crop": [
+        153,
+        27,
+        64,
+        64
+      ],
+      "contentBounds": [
+        10,
+        12,
+        51,
+        54
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  },
+  {
+    "id": 100211,
+    "name": "水平双向箭头",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      42.67,
+      42.67
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      64,
+      64
+    ],
+    "url": "/assets/function-monochrome/100211.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-6.png",
+      "sha256": "bd3610c5c8e5a965bc0bf0033adcf57f4acec5bfbee36f63a41e33e30c255616",
+      "crop": [
+        269,
+        27,
+        64,
+        64
+      ],
+      "contentBounds": [
+        4,
+        16,
+        58,
+        49
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  },
+  {
+    "id": 100212,
+    "name": "垂直双向箭头",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      42.67,
+      42.67
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      64,
+      64
+    ],
+    "url": "/assets/function-monochrome/100212.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-6.png",
+      "sha256": "bd3610c5c8e5a965bc0bf0033adcf57f4acec5bfbee36f63a41e33e30c255616",
+      "crop": [
+        386,
+        27,
+        64,
+        64
+      ],
+      "contentBounds": [
+        14,
+        6,
+        47,
+        60
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  },
+  {
+    "id": 100213,
+    "name": "禁止",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      42.67,
+      42.67
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      64,
+      64
+    ],
+    "url": "/assets/function-monochrome/100213.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-6.png",
+      "sha256": "bd3610c5c8e5a965bc0bf0033adcf57f4acec5bfbee36f63a41e33e30c255616",
+      "crop": [
+        502,
+        27,
+        64,
+        64
+      ],
+      "contentBounds": [
+        5,
+        7,
+        58,
+        59
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  },
+  {
+    "id": 100214,
+    "name": "相机",
+    "category": "功能图片-单色",
+    "defaultSize": [
+      42.67,
+      42.67
+    ],
+    "sizeSource": "用户确认，2026-11-29",
+    "pixelSize": [
+      64,
+      64
+    ],
+    "url": "/assets/function-monochrome/100214.png",
+    "format": "PNG",
+    "fidelity": "screenshot-reconstructed",
+    "source": {
+      "file": "assets-source/function-monochrome/sheet-6.png",
+      "sha256": "bd3610c5c8e5a965bc0bf0033adcf57f4acec5bfbee36f63a41e33e30c255616",
+      "crop": [
+        619,
+        27,
+        64,
+        64
+      ],
+      "contentBounds": [
+        6,
+        12,
+        55,
+        54
+      ],
+      "method": "white-over-row-sampled-background-alpha"
+    }
+  }
+]

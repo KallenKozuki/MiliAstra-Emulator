@@ -1,0 +1,62 @@
+[
+  {
+    "id": 100001,
+    "name": "方形",
+    "defaultSize": [
+      170,
+      170
+    ],
+    "fidelity": "reconstructed",
+    "file": "100001.svg"
+  },
+  {
+    "id": 100002,
+    "name": "圆形",
+    "defaultSize": [
+      170,
+      170
+    ],
+    "fidelity": "reconstructed",
+    "file": "100002.svg"
+  },
+  {
+    "id": 100003,
+    "name": "三角形",
+    "defaultSize": [
+      170,
+      170
+    ],
+    "fidelity": "reconstructed",
+    "file": "100003.svg"
+  },
+  {
+    "id": 100004,
+    "name": "四角星",
+    "defaultSize": [
+      170,
+      170
+    ],
+    "fidelity": "reconstructed",
+    "file": "100004.svg"
+  },
+  {
+    "id": 100005,
+    "name": "五角星",
+    "defaultSize": [
+      170,
+      170
+    ],
+    "fidelity": "reconstructed",
+    "file": "100005.svg"
+  },
+  {
+    "id": 100006,
+    "name": "圆环",
+    "defaultSize": [
+      170,
+      170
+    ],
+    "fidelity": "reconstructed",
+    "file": "100006.svg"
+  }
+]

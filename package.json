@@ -1,0 +1,36 @@
+{
+  "name": "miliastra-emulator",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "predev": "tsx scripts/prepare-assets.ts",
+    "prebuild": "tsx scripts/prepare-assets.ts",
+    "dev": "tsx server/main.ts",
+    "start": "tsx server/main.ts --production",
+    "build": "tsc --noEmit && vite build",
+    "test": "tsx --test tests/*.test.ts",
+    "test:browser": "tsx scripts/verify-production.ts",
+    "test:production": "tsx scripts/verify-production.ts",
+    "test:performance": "tsx scripts/measure-performance.ts"
+  },
+  "dependencies": {
+    "chokidar": "6.0.0",
+    "rainsi-lua": "1.10.4",
+    "luaparse": "0.3.1",
+    "pixi.js": "8.23.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.1",
+    "@types/node": "26.6.11",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.3.0",
+    "tsx": "4.23.15",
+    "typescript": "7.0.2",
+    "vite": "8.4.0"
+  }
+}
